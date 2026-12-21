@@ -1,0 +1,19 @@
+{
+  "sec": {
+    "CIK0000320193.json": {
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+      "bytes": 3859564,
+      "source": "SEC EDGAR companyfacts (manual download, data/raw/sec)"
+    },
+    "CIK0000789019.json": {
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "bytes": 4938072,
+      "source": "SEC EDGAR companyfacts (manual download, data/raw/sec)"
+    },
+    "CIK0001045810.json": {
+      "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+      "bytes": 4146627,
+      "source": "SEC EDGAR companyfacts (manual download, data/raw/sec)"
+    }
+  }
+}

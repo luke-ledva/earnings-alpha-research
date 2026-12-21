@@ -1,0 +1,11 @@
+{
+  "companies": 99,
+  "rows": 6686,
+  "months_with_entries": 204,
+  "median_names_per_month": 15.0,
+  "max_names_per_month": 77,
+  "holdout_months": 76,
+  "holdout_median_names": 17.5,
+  "rows_with_63d_outcome": 6489,
+  "runtime_seconds": 40.5
+}

@@ -1,0 +1,101 @@
+ticker,sec_title,yahoo_name,similarity
+GLW,CORNING INC /NY,Corning Incorporated,0.63
+TROW,PRICE T ROWE GROUP INC,"T. Rowe Price Group, Inc.",0.64
+MMM,3M CO,3M Company,0.67
+CSX,CSX CORP,CSX Corporation,0.7
+OLN,OLIN Corp,Olin Corporation,0.72
+QCOM,QUALCOMM INC/DE,QUALCOMM Incorporated,0.72
+CNDT,CONDUENT Inc,Conduent Incorporated,0.73
+MAT,MATTEL INC /DE/,"Mattel, Inc.",0.74
+UVV,UNIVERSAL CORP /VA/,Universal Corporation,0.75
+UTL,UNITIL CORP,Unitil Corporation,0.76
+DVN,DEVON ENERGY CORP/DE,Devon Energy Corporation,0.77
+MCD,MCDONALDS CORP,McDonald's Corporation,0.78
+MCK,MCKESSON CORP,McKesson Corporation,0.79
+OTEX,OPEN TEXT CORP,Open Text Corporation,0.8
+MUR,MURPHY OIL CORP,Murphy Oil Corporation,0.81
+CSL,CARLISLE COMPANIES INC,Carlisle Companies Incorporated,0.83
+CUZ,COUSINS PROPERTIES INC,Cousins Properties Incorporated,0.83
+CCL,Carnival Corp Ltd.,Carnival Corporation Ltd.,0.84
+PRIM,Primoris Services Corp,Primoris Services Corporation,0.86
+EHC,Encompass Health Corp,Encompass Health Corporation,0.86
+WWW,WOLVERINE WORLD WIDE INC /DE/,"Wolverine World Wide, Inc.",0.87
+IDXX,IDEXX LABORATORIES INC /DE,"IDEXX Laboratories, Inc.",0.88
+TISI,TEAM INC,"Team, Inc.",0.89
+VAC,MARRIOTT VACATIONS WORLDWIDE Corp,Marriott Vacations Worldwide Corporation,0.9
+ALX,ALEXANDERS INC,"Alexander's, Inc.",0.9
+SHEN,SHENANDOAH TELECOMMUNICATIONS CO/VA/,Shenandoah Telecommunications Company,0.9
+CACI,CACI INTERNATIONAL INC /DE/,CACI International Inc,0.9
+DXCM,DEXCOM INC,"DexCom, Inc.",0.91
+BBY,BEST BUY CO INC,"Best Buy Co., Inc.",0.91
+ROL,ROLLINS INC,"Rollins, Inc.",0.92
+NOG,"NORTHERN OIL & GAS, INC.","Northern Oil and Gas, Inc.",0.92
+EQIX,EQUINIX INC,"Equinix, Inc.",0.92
+WTI,W&T OFFSHORE INC,"W&T Offshore, Inc.",0.94
+SNAP,Snap Inc,Snap Inc.,0.94
+EXTR,EXTREME NETWORKS INC,"Extreme Networks, Inc.",0.95
+MLI,MUELLER INDUSTRIES INC,"Mueller Industries, Inc.",0.96
+WERN,WERNER ENTERPRISES INC,"Werner Enterprises, Inc.",0.96
+AEIS,ADVANCED ENERGY INDUSTRIES INC,"Advanced Energy Industries, Inc.",0.97
+AEO,AMERICAN EAGLE OUTFITTERS INC,"American Eagle Outfitters, Inc.",0.97
+UHS,UNIVERSAL HEALTH SERVICES INC,"Universal Health Services, Inc.",0.97
+ELS,EQUITY LIFESTYLE PROPERTIES INC,"Equity LifeStyle Properties, Inc.",0.97
+NRP,NATURAL RESOURCE PARTNERS LP,Natural Resource Partners L.P.,0.97
+MPT,MEDICAL PROPERTIES TRUST INC,"Medical Properties Trust, Inc.",0.97
+OII,OCEANEERING INTERNATIONAL INC,"Oceaneering International, Inc.",0.97
+KMT,KENNAMETAL INC,Kennametal Inc.,0.97
+BAX,BAXTER INTERNATIONAL INC,Baxter International Inc.,0.98
+IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC,International Flavors & Fragrances Inc.,0.99
+LBRT,Liberty Energy Inc.,Liberty Energy Inc.,1.0
+AROC,"Archrock, Inc.","Archrock, Inc.",1.0
+V,VISA INC.,Visa Inc.,1.0
+IDCC,"InterDigital, Inc.","InterDigital, Inc.",1.0
+FOR,Forestar Group Inc.,Forestar Group Inc.,1.0
+APLE,"Apple Hospitality REIT, Inc.","Apple Hospitality REIT, Inc.",1.0
+FTI,TechnipFMC plc,TechnipFMC plc,1.0
+JELD,"JELD-WEN Holding, Inc.","JELD-WEN Holding, Inc.",1.0
+BNL,"Broadstone Net Lease, Inc.","Broadstone Net Lease, Inc.",1.0
+YUMC,"Yum China Holdings, Inc.","Yum China Holdings, Inc.",1.0
+DK,"Delek US Holdings, Inc.","Delek US Holdings, Inc.",1.0
+ADNT,Adient plc,Adient plc,1.0
+BNED,"Barnes & Noble Education, Inc.","Barnes & Noble Education, Inc.",1.0
+ESI,Element Solutions Inc,Element Solutions Inc,1.0
+ALLE,Allegion plc,Allegion plc,1.0
+DELL,Dell Technologies Inc.,Dell Technologies Inc.,1.0
+SXC,"SunCoke Energy, Inc.","SunCoke Energy, Inc.",1.0
+VISN,"Vistance Networks, Inc.","Vistance Networks, Inc.",1.0
+USAC,"USA Compression Partners, LP","USA Compression Partners, LP",1.0
+MPLX,MPLX LP,MPLX LP,1.0
+PLAY,"Dave & Buster's Entertainment, Inc.","Dave & Buster's Entertainment, Inc.",1.0
+TRIP,"TripAdvisor, Inc.","Tripadvisor, Inc.",1.0
+POST,"Post Holdings, Inc.","Post Holdings, Inc.",1.0
+NOW,"ServiceNow, Inc.","ServiceNow, Inc.",1.0
+OGE,OGE ENERGY CORP.,OGE Energy Corp.,1.0
+GME,GameStop Corp.,GameStop Corp.,1.0
+AAL,American Airlines Group Inc.,American Airlines Group Inc.,1.0
+J,JACOBS SOLUTIONS INC.,Jacobs Solutions Inc.,1.0
+ES,EVERSOURCE ENERGY,Eversource Energy,1.0
+KBH,KB HOME,KB Home,1.0
+EIX,EDISON INTERNATIONAL,Edison International,1.0
+DORM,"Dorman Products, Inc.","Dorman Products, Inc.",1.0
+REGN,"REGENERON PHARMACEUTICALS, INC.","Regeneron Pharmaceuticals, Inc.",1.0
+MNRO,"MONRO, INC.","Monro, Inc.",1.0
+FOSL,"Fossil Group, Inc.","Fossil Group, Inc.",1.0
+ATR,"APTARGROUP, INC.","AptarGroup, Inc.",1.0
+SNEX,StoneX Group Inc.,StoneX Group Inc.,1.0
+OMCL,"OMNICELL, INC.","Omnicell, Inc.",1.0
+DVA,DAVITA INC.,DaVita Inc.,1.0
+AZTA,"Azenta, Inc.","Azenta, Inc.",1.0
+OPCH,"Option Care Health, Inc.","Option Care Health, Inc.",1.0
+ANGI,Angi Inc.,Angi Inc.,1.0
+COTY,COTY INC.,Coty Inc.,1.0
+SLAB,SILICON LABORATORIES INC.,Silicon Laboratories Inc.,1.0
+HST,"HOST HOTELS & RESORTS, INC.","Host Hotels & Resorts, Inc.",1.0
+BKNG,Booking Holdings Inc.,Booking Holdings Inc.,1.0
+JAZZ,Jazz Pharmaceuticals plc,Jazz Pharmaceuticals plc,1.0
+ENS,EnerSys,EnerSys,1.0
+GPRE,Green Plains Inc.,Green Plains Inc.,1.0
+WMG,Warner Music Group Corp.,Warner Music Group Corp.,1.0
+DBI,Designer Brands Inc.,Designer Brands Inc.,1.0
+SBH,"Sally Beauty Holdings, Inc.","Sally Beauty Holdings, Inc.",1.0
+WH,"WYNDHAM HOTELS & RESORTS, INC.","Wyndham Hotels & Resorts, Inc.",1.0

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.DS_Store
+*.egg-info/
+*.bak
+
+# Raw inputs: SEC archives, Yahoo downloads, and anything derived from them. Never commit.
+data/raw/
+
+# Restricted derived data: per-company return series and per-day price audits (Yahoo-derived).
+results/dataset.csv
+results/case_studies.csv
+data/derived/audit_*.csv
+reports/figures/*scatter*.png
